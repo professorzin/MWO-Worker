@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mwo2bot",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "vars": {
+    "BOT_USERNAME": "MWO2BOT",
+    "SITE_NAME": "MovieWallahz Official",
+    "CHANNEL_JOIN_URL": ""
+  },
+  "d1_databases": [
+    {
+      "binding": "MWO_DB",
+      "database_name": "mwo2bot-db",
+      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+    }
+  ]
+}

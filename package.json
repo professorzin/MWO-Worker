@@ -1,0 +1,18 @@
+{
+  "name": "mwo2bot-workers",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MovieWallahz Telegram private-channel deep link bot for Cloudflare Workers and Node.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:local": "wrangler d1 execute MWO_DB --local --file=./schema.sql",
+    "db:remote": "wrangler d1 execute MWO_DB --remote --file=./schema.sql",
+    "webhook": "node --env-file=.env scripts/set-webhook.mjs",
+    "node": "node --env-file=.env src/server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=22.12" },
+  "devDependencies": { "wrangler": "^4.0.0" }
+}
